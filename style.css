@@ -1,0 +1,181 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  color: white;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+/* navigation bar start */
+.hero {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 25px;
+}
+
+.logo {
+  font-size: 40px;
+  letter-spacing: 3px;
+}
+
+#logo {
+  color: #d29e74;
+}
+
+nav ul li {
+  list-style-type: none;
+  display: inline-block;
+  padding: 10px 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  font-weight: bold;
+  color: white;
+}
+
+nav ul li a:hover {
+  color: #d29e74;
+  transition: 0.3s;
+}
+
+nav ul li a:focus {
+  background-color: #d29e74;
+  color: white;
+}
+/* navigation bar end */
+
+hr {
+  height: 50px;
+  background: transparent;
+  border: none;
+}
+
+.hm-c,
+.wc-c,
+.st-c,
+.stf-c,
+.menu-c,
+.rutn-c,
+.dmenu-c,
+.form-c,
+.cntk-c,
+.pf-c,
+.certi-c {
+  position: relative;
+  padding: 70px 0;
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+.pfc {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.h1 {
+  font-size: 40px;
+  font-weight: bolder;
+  color: #d29e74;
+  line-height: 30px;
+}
+
+.h2 {
+  font-weight: bold;
+  font-size: 30px;
+  letter-spacing: 3px;
+}
+
+.h3 {
+  font-size: 20px;
+  color: #d29e74;
+  font-weight: bolder;
+}
+
+img {
+  margin-top: 10px;
+  margin-bottom: 15px;
+}
+
+.description {
+  width: 600px;
+}
+
+.menu-c a {
+  color: #d29e74;
+}
+
+table {
+  margin-top: 30px;
+  border-collapse: collapse;
+  background-color: #25272c;
+}
+
+td,
+th {
+  border: 1px solid #434355;
+  padding: 8px;
+}
+
+tr:nth-child(even) {
+  background-color: #5f6470;
+}
+
+.actualmenu {
+  display: flex;
+  justify-content: space-around;
+}
+
+.pding {
+  padding-left: 40px;
+  padding-bottom: 25px;
+}
+
+.cpyrit-c {
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+#namei,
+#phonei,
+#emaili,
+#guestsi,
+#orderi,
+#timei {
+  width: 300px;
+  height: 35px;
+  outline: none;
+  padding-left: 10px;
+  background-color: #181a1b;
+}
+
+button {
+  padding: 5px 15px;
+  color: black;
+  cursor: pointer;
+}
+
+#cer {
+  width: 300px;
+  height: 150px;
+}
+
+.h3 {
+  font-size: 20px;
+  font-weight: bolder;
+  color: #d29e74;
+}
